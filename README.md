@@ -6,11 +6,10 @@ This is a handoff package for the v2.7 Pune miniature-city film. It includes a 1
 
 | File | Details |
 | --- | --- |
-| `assets/video/v2.7_Pune.mp4` | 1920×1080 master, 60 seconds |
-| `assets/video/v2.7_Pune_social_720p.mp4` | 1280×720 H.264 social copy, about 22 MB |
-| `assets/video/v2.0_Pune_picture_master.mp4` | Original picture source used for v2.7 |
+| `v2.7_Pune_social_720p.mp4` | 1280×720 H.264 social copy, about 22 MB |
+| [v2.7.0 Release assets](https://github.com/finkrishna/Pune-City-Alive/releases/tag/v2.7.0) | 1080p master, original picture source, score WAV, source audio, Blender file and source ZIP |
 
-The v2.7 soundtrack keeps the full supplied tutari recording at the opening. The supplied 15.31-second dhol-tasha recording enters at 10 seconds and loops with short crossfades through the ending. The score is also provided separately at `assets/audio/v2.7_score.wav`.
+The v2.7 soundtrack keeps the full supplied tutari recording at the opening. The supplied 15.31-second dhol-tasha recording enters at 10 seconds and loops with short crossfades through the ending. The separate score WAV and source recordings are attached to the release.
 
 ## Rebuild the audio and mux
 
@@ -32,4 +31,4 @@ See [RIGHTS.md](RIGHTS.md) before reusing or redistributing media. The source sc
 
 ## Reproducibility
 
-See `MANIFEST.sha256` for checksums of the packaged media. Large MP4s are tracked with Git LFS.
+See `MANIFEST.sha256` for checksums of the packaged media. Large binary media is attached to the release to keep ordinary repository clones small.
